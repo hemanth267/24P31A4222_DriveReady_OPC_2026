@@ -1,0 +1,22 @@
+product_id,name,color,size,price,stock
+P101,Cotton T-Shirt,Black,S,599,12
+P102,Cotton T-Shirt,Black,M,599,8
+P103,Cotton T-Shirt,Black,L,599,25
+P104,Cotton T-Shirt,Black,XL,599,0
+P105,Cotton T-Shirt,White,M,599,15
+P106,Cotton T-Shirt,White,L,599,10
+P107,Cotton T-Shirt,Navy,L,599,6
+P108,Cotton T-Shirt,Navy,XL,599,4
+P201,Hoodie,Grey,M,1299,9
+P202,Hoodie,Grey,L,1299,7
+P203,Hoodie,Grey,XL,1299,3
+P204,Hoodie,Black,M,1299,5
+P205,Hoodie,Black,L,1299,0
+P301,Denim Jeans,Blue,M,1499,10
+P302,Denim Jeans,Blue,L,1499,6
+P303,Denim Jeans,Black,L,1499,4
+P401,Kurta,Maroon,M,999,14
+P402,Kurta,Maroon,L,999,11
+P403,Kurta,Maroon,XL,999,5
+P404,Kurta,Mustard,S,999,7
+P405,Kurta,Mustard,M,999,9
