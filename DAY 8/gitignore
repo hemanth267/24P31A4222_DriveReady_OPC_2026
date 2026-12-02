@@ -1,0 +1,5 @@
+.venv/
+.env
+__pycache__/
+team.log
+data/chroma/
