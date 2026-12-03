@@ -1,0 +1,19 @@
+E-COMMERCE STORE FAQ
+
+Shipping:
+Add your actual delivery areas, delivery timelines and shipping charges here.
+
+Returns:
+Add your actual return window, product condition requirements and return process here.
+
+Refunds:
+Add your actual refund eligibility and processing timeline here.
+
+Payments:
+Add the payment methods your store accepts. Never ask customers to send card PINs, passwords or OTPs in chat.
+
+Order tracking:
+Customers should provide their order ID to check an order saved in the orders.csv file.
+
+Important:
+These are starter instructions. Replace this file with your real store policies before using the bot with customers.

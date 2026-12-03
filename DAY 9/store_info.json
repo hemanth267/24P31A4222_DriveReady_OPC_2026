@@ -1,0 +1,16 @@
+{
+  "store_name": "TechZone",
+  "business_type": "E-commerce Electronics Store",
+  "description": "TechZone is an online store specializing in electronics, gadgets, smart devices and computer accessories.",
+  "categories": [
+    "Electronics",
+    "Computer Accessories",
+    "Smart Devices",
+    "Home Electronics"
+  ],
+  "sales_channel": "Online",
+  "currency": "INR",
+  "contact_email": "",
+  "contact_phone": "",
+  "business_hours": "Online shopping available 24/7"
+}
