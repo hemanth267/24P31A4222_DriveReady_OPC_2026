@@ -1,0 +1,41 @@
+product_id,name,category,brand,description,price,stock
+P001,Wireless Mouse,Electronics,Logitech,2.4 GHz wireless optical mouse,799,25
+P002,Bluetooth Headphones,Electronics,boAt,Wireless over-ear headphones,1499,18
+P003,Mechanical Keyboard,Electronics,Redragon,RGB mechanical gaming keyboard,2499,10
+P004,USB-C Fast Charger,Electronics,Anker,30W USB-C fast charging adapter,999,22
+P005,Smart Watch,Wearables,Noise,Fitness and notification smartwatch,1999,12
+P006,Power Bank 20000mAh,Electronics,Ambrane,20000mAh portable power bank,1799,16
+P007,Bluetooth Speaker,Electronics,JBL,Portable Bluetooth speaker,2299,9
+P008,Webcam 1080p,Electronics,Logitech,Full HD USB webcam,1899,8
+P009,USB-C Hub,Electronics,Portronics,Multiport USB-C adapter hub,1199,14
+P010,Laptop Stand,Accessories,Portronics,Adjustable aluminium laptop stand,899,20
+P011,Cotton Bedsheet,Home & Living,Spaces,Double-bed cotton bedsheet,1299,11
+P012,Microfiber Pillow,Home & Living,SleepyCat,Soft microfiber sleeping pillow,599,24
+P013,LED Desk Lamp,Home & Living,Wipro,Adjustable LED study lamp,749,17
+P014,Wall Clock,Home & Living,Ajanta,Quartz wall clock,499,13
+P015,Storage Organizer,Home & Living,HomeStrap,Multipurpose storage organizer,399,30
+P016,Electric Kettle 1.5L,Kitchen,Prestige,Stainless steel electric kettle,1199,10
+P017,Mixer Grinder,Kitchen,Butterfly,750W mixer grinder with jars,2899,7
+P018,Nonstick Frying Pan,Kitchen,Pigeon,Nonstick frying pan,699,15
+P019,Stainless Steel Water Bottle,Kitchen,Milton,750ml insulated water bottle,549,28
+P020,Lunch Box,Kitchen,Cello,Leak-resistant lunch box,449,21
+P021,Vacuum Flask,Kitchen,Milton,1 litre insulated vacuum flask,899,12
+P022,Air Fryer,Kitchen,AGARO,4 litre digital air fryer,4999,5
+P023,Kitchen Knife Set,Kitchen,Wonderchef,Multi-piece kitchen knife set,999,9
+P024,Digital Kitchen Scale,Kitchen,HealthSense,Digital food weighing scale,699,14
+P025,Face Wash,Personal Care,Himalaya,Gentle daily cleansing face wash,199,35
+P026,Moisturizing Lotion,Personal Care,Nivea,Daily body moisturizing lotion,249,27
+P027,Shampoo,Personal Care,Dove,Nourishing daily-use shampoo,299,23
+P028,Electric Toothbrush,Personal Care,Oral-B,Rechargeable electric toothbrush,1299,8
+P029,Hair Dryer,Personal Care,Philips,Compact hair dryer,1399,10
+P030,Trimmer,Personal Care,Philips,Cordless grooming trimmer,1699,11
+P031,Backpack,Bags & Accessories,Skybags,Everyday laptop backpack,1499,14
+P032,Travel Duffel Bag,Bags & Accessories,American Tourister,Medium travel duffel bag,1799,6
+P033,Sunglasses,Fashion Accessories,Fastrack,UV-protection sunglasses,999,19
+P034,Analog Wrist Watch,Fashion Accessories,Fastrack,Classic analog wrist watch,1599,9
+P035,Wallet,Fashion Accessories,WildHorn,Compact bifold wallet,499,26
+P036,Notebook Set,Stationery,Classmate,Pack of three ruled notebooks,150,40
+P037,Ball Pen Pack,Stationery,Reynolds,Pack of ten blue ball pens,100,50
+P038,Desk Organizer,Stationery,Oddy,Multi-compartment desktop organizer,349,18
+P039,Yoga Mat,Sports & Fitness,Boldfit,Anti-slip exercise yoga mat,799,13
+P040,Skipping Rope,Sports & Fitness,Strauss,Adjustable fitness skipping rope,249,22
